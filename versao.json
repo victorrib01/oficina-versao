@@ -1,7 +1,7 @@
 {
-  "versao": "1.18.0",
+  "versao": "1.19.0",
   "arquivos": {
-    "win": "https://github.com/victorrib01/oficina-versao/releases/download/v1.18.0/InstalarOficina-1.18.0.exe",
-    "win7": "https://github.com/victorrib01/oficina-versao/releases/download/v1.18.0/oficina-win7-1.18.0.js"
+    "win": "https://github.com/victorrib01/oficina-versao/releases/download/v1.19.0/InstalarOficina-1.19.0.exe",
+    "win7": "https://github.com/victorrib01/oficina-versao/releases/download/v1.19.0/oficina-win7-1.19.0.js"
   }
 }
