@@ -1,7 +1,7 @@
 {
-  "versao": "1.23.0",
+  "versao": "1.23.1",
   "arquivos": {
-    "win": "https://github.com/victorrib01/oficina-versao/releases/download/v1.23.0/InstalarOficina-1.23.0.exe",
-    "win7": "https://github.com/victorrib01/oficina-versao/releases/download/v1.23.0/oficina-win7-1.23.0.js"
+    "win": "https://github.com/victorrib01/oficina-versao/releases/download/v1.23.1/InstalarOficina-1.23.1.exe",
+    "win7": "https://github.com/victorrib01/oficina-versao/releases/download/v1.23.1/oficina-win7-1.23.1.js"
   }
 }
